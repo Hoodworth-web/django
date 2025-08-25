@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hermes Messaging App - Wireframes</title>
+  <link rel="stylesheet" href="hermes_styles.css">
+<script src="https://sites.super.myninja.ai/_assets/ninja-daytona-script.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Hermes Messaging App - Wireframes</h1>
+    <p>These wireframes illustrate the minimalist, offline-first design approach for the Hermes messaging application with the divine messenger-inspired color palette.</p>
+    
+    <div class="wireframe-container">
+      <!-- Conversation List Screen -->
+      <div>
+        <h2 class="wireframe-title">Conversations</h2>
+        <div class="wireframe">
+          <div class="connection-status mesh-status">Mesh Network · 3 peers nearby</div>
+          <div class="header">
+            <div class="header-title">Messages</div>
+            <div class="header-actions">
+              <div class="header-icon"></div>
+            </div>
+          </div>
+          
+          <div class="content">
+            <div class="search-bar">
+              <div class="search-icon"></div>
+              <div class="search-placeholder">Search messages</div>
+            </div>
+            
+            <div class="conversation-list">
+              <div class="conversation-item">
+                <div class="conversation-avatar"></div>
+                <div class="conversation-details">
+                  <div class="conversation-header">
+                    <div class="conversation-name">Alex Kim</div>
+                    <div class="conversation-time">10:42 AM</div>
+                  </div>
+                  <div class="conversation-preview">Let's meet at the coffee shop around 3pm</div>
+                  <div class="conversation-status">
+                    <div class="status-indicator status-online"></div>
+                    <div class="status-text">Online</div>
+                  </div>
+                </div>
+              </div>
+              
+              <div class="conversation-item">
+                <div class="conversation-avatar"></div>
+                <div class="conversation-details">
+                  <div class="conversation-header">
+                    <div class="conversation-name">Taylor Morgan</div>
+                    <div class="conversation-time">Yesterday</div>
+                  </div>
+                  <div class="conversation-preview">Did you get the files I sent?</div>
+                  <div class="conversation-status">
+                    <div class="status-indicator status-offline"></div>
+                    <div class="status-text">Offline</div>
+                  </div>
+                </div>
+              </div>
+              
+              <div class="conversation-item">
+                <div class="conversation-avatar"></div>
+                <div class="conversation-details">
+                  <div class="conversation-header">
+                    <div class="conversation-name">Project Team</div>
+                    <div class="conversation-time">Yesterday</div>
+                  </div>
+                  <div class="conversation-preview">Jordan: I've updated the schedule</div>
+                  <div class="conversation-status">
+                    <div class="status-indicator status-mesh"></div>
+                    <div class="status-text">Mesh · 3 online</div>
+                  </div>
+                </div>
+              </div>
+              
+              <div class="conversation-item">
+                <div class="conversation-avatar"></div>
+                <div class="conversation-details">
+                  <div class="conversation-header">
+                    <div class="conversation-name">Sam Rivera</div>
+                    <div class="conversation-time">Monday</div>
+                  </div>
+                  <div class="conversation-preview">Thanks for the help with the presentation!</div>
+                  <div class="conversation-status">
+                    <div class="status-indicator status-offline"></div>
+                    <div class="status-text">Last seen 2d ago</div>
+                  </div>
+                </div>
+              </div>
+              
+              <div class="conversation-item">
+                <div class="conversation-avatar"></div>
+                <div class="conversation-details">
+                  <div class="conversation-header">
+                    <div class="conversation-name">Jamie Chen</div>
+                    <div class="conversation-time">Sunday</div>
+                  </div>
+                  <div class="conversation-preview">Are we still on for hiking this weekend?</div>
+                  <div class="conversation-status">
+                    <div class="status-indicator status-online"></div>
+                    <div class="status-text">Online</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="fab">
+            <div class="fab-icon"></div>
+          </div>
+          
+          <div class="nav-bar">
+            <div class="nav-item active">
+              <div class="nav-icon"></div>
+              <div class="nav-label">Messages</div>
+            </div>
+            <div class="nav-item">
+              <div class="nav-icon"></div>
+              <div class="nav-label">Contacts</div>
+            </div>
+            <div class="nav-item">
+              <div class="nav-icon"></div>
+              <div class="nav-label">Settings</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Self-Destructing Messages Screen -->
+      <div>
+        <h2 class="wireframe-title">Self-Destructing Messages</h2>
+        <div class="wireframe">
+          <div class="connection-status">End-to-End Encrypted</div>
+          <div class="header">
+            <div class="header-title">Alex Kim</div>
+            <div class="header-actions">
+              <div class="header-icon"></div>
+              <div class="header-icon"></div>
+            </div>
+          </div>
+          
+          <div class="content">
+            <div class="message-thread">
+              <div class="date-separator">
+                <span class="date-text">Today</span>
+              </div>
+              
+              <div class="message message-incoming">
+                <div class="message-text">Hey, are you free to meet up today?</div>
+                <div class="message-time">10:30 AM</div>
+              </div>
+              
+              <div class="message message-outgoing">
+                <div class="message-text">Sure! What time works for you?</div>
+                <div class="message-time">10:35 AM <span class="message-status"><span class="status-icon"></span></span></div>
+              </div>
+              
+              <div class="message message-incoming">
+                <div class="message-text">How about 3pm at the coffee shop downtown?</div>
+                <div class="message-time">10:37 AM</div>
+              </div>
+              
+              <div class="message message-outgoing message-ephemeral">
+                <div class="message-text">Perfect. I'll be there. Here's my private number in case you need to reach me: 555-123-4567</div>
+                <div class="message-time">10:42 AM <span class="message-status"><span class="status-icon"></span></span></div>
+                <div class="countdown-timer">
+                  <svg viewBox="0 0 36 36">
+                    <circle cx="18" cy="18" r="16"></circle>
+                  </svg>
+                </div>
+                <div style="font-size: 10px; margin-top: 8px; text-align: center; opacity: 0.8;">This message will self-destruct in 5 minutes</div>
+              </div>
+              
+              <div class="message message-incoming">
+                <div class="message-text">Got it! I'll bring the updated designs we talked about.</div>
+                <div class="message-time">10:45 AM</div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="message-input-container">
+            <div class="attachment-button"></div>
+            <div class="message-input">Type a message...</div>
+            <div class="send-button"></div>
+          </div>
+          
+          <div class="nav-bar">
+            <div class="nav-item active">
+              <div class="nav-icon"></div>
+              <div class="nav-label">Messages</div>
+            </div>
+            <div class="nav-item">
+              <div class="nav-icon"></div>
+              <div class="nav-label">Contacts</div>
+            </div>
+            <div class="nav-item">
+              <div class="nav-icon"></div>
+              <div class="nav-label">Settings</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Self-Destructing Message Composition -->
+      <div>
+        <h2 class="wireframe-title">Ephemeral Message Creation</h2>
+        <div class="wireframe">
+          <div class="header">
+            <div class="header-title">Alex Kim</div>
+            <div class="header-actions">
+              <div class="header-icon"></div>
+            </div>
+          </div>
+          
+          <div class="content" style="display: flex; flex-direction: column; height: 100%;">
+            <div style="flex: 1; padding-bottom: var(--spacing-md);">
+              <div class="message-thread">
+                <div class="date-separator">
+                  <span class="date-text">Today</span>
+                </div>
+                
+                <div class="message message-incoming">
+                  <div class="message-text">Can you send me the meeting details?</div>
+                  <div class="message-time">11:15 AM</div>
+                </div>
+              </div>
+            </div>
+            
+            <div style="background-color: rgba(93, 63, 106, 0.1); border-radius: var(--radius-md); padding: var(--spacing-md); margin-bottom: var(--spacing-md);">
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--spacing-md);">
+                <div style="font-weight: 600; color: var(--messenger-purple);">Self-Destructing Message</div>
+                <div style="font-size: var(--font-size-xs); color: var(--light-text-secondary);">
+                  <span style="color: var(--messenger-purple); font-weight: 500;">5 minutes</span> after reading
+                </div>
+              </div>
+              
+              <div style="background-color: white; border-radius: var(--radius-md); padding: var(--spacing-md); min-height: 100px; border: 1px solid var(--messenger-purple);">
+                Here are the login credentials for the client presentation:
+                
+                URL: https://meeting.example.com/presentation
+                Username: client_demo
+                Password: Secure2025!
+              </div>
+              
+              <div style="display: flex; justify-content: space-between; margin-top: var(--spacing-md);">
+                <div style="display: flex; align-items: center; gap: var(--spacing-xs); font-size: var(--font-size-xs); color: var(--light-text-secondary);">
+                  <div style="width: 16px; height: 16px; border-radius: 50%; background-color: var(--messenger-purple);"></div>
+                  Screenshot protection enabled
+                </div>
+                <div style="font-size: var(--font-size-xs); color: var(--messenger-purple);">Change duration</div>
+              </div>
+            </div>
+            
+            <div style="display: flex; gap: var(--spacing-md);">
+              <div style="flex: 1; padding: var(--spacing-md); text-align: center; border-radius: var(--radius-md); border: 1px solid var(--light-divider); color: var(--light-text-secondary);">
+                Cancel
+              </div>
+              <div style="flex: 1; padding: var(--spacing-md); text-align: center; border-radius: var(--radius-md); background-color: var(--messenger-purple); color: white;">
+                Send
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Emergency Mode Screen -->
+      <div>
+        <h2 class="wireframe-title">Emergency Mode</h2>
+        <div class="wireframe emergency-mode">
+          <div class="connection-status" style="background-color: var(--pomegranate);">EMERGENCY MODE ACTIVE</div>
+          <div class="header" style="background-color: #3D1C1E;">
+            <div class="header-title">Emergency Contacts</div>
+            <div class="header-actions">
+              <div class="header-icon"></div>
+            </div>
+          </div>
+          
+          <div class="content">
+            <div style="text-align: center; margin: var(--spacing-lg) 0;">
+              <div style="width: 80px; height: 80px; border-radius: 50%; background-color: var(--pomegranate); margin: 0 auto;"></div>
+              <h3 style="color: var(--pomegranate); margin-top: var(--spacing-md);">SOS Active</h3>
+              <p style="color: var(--light-text-secondary); font-size: var(--font-size-sm);">Broadcasting your location to emergency contacts</p>
+              <div style="padding: var(--spacing-md); background-color: #FFF3F3; border-radius: var(--radius-md); margin-top: var(--spacing-md);">
+                <p style="margin: 0; font-size: var(--font-size-sm); color: var(--pomegranate);">Battery Saving Mode Enabled</p>
+                <p style="margin: var(--spacing-xs) 0 0; font-size: var(--font-size-xs); color: var(--light-text-secondary);">Estimated 36 hours remaining</p>
+              </div>
+            </div>
+            
+            <div class="contact-section">
+              <div class="section-header" style="background-color: #FFF3F3; color: var(--pomegranate);">EMERGENCY CONTACTS</div>
+              <div class="contact-item">
+                <div class="contact-avatar"></div>
+                <div class="contact-details">
+                  <div class="contact-name">Alex Kim</div>
+                  <div class="contact-status" style="color: var(--divine-message);">Message Delivered · 5m ago</div>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-avatar"></div>
+                <div class="contact-details">
+                  <div class="contact-name">Emergency Services</div>
+                  <div class="contact-status">Attempting to reach...</div>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-avatar"></div>
+                <div class="contact-details">
+                  <div class="contact-name">Jamie Chen</div>
+                  <div class="contact-status" style="color: var(--divine-message);">Message Delivered · 8m ago</div>
+                </div>
+              </div>
+            </div>
+            
+            <div style="margin-top: var(--spacing-xl); text-align: center;">
+              <div class="emergency-button">
+                Deactivate Emergency Mode
+              </div>
+            </div>
+          </div>
+          
+          <div class="nav-bar" style="background-color: #FFF3F3;">
+            <div class="nav-item active">
+              <div class="nav-icon emergency-icon"></div>
+              <div class="nav-label" style="color: var(--pomegranate);">Emergency</div>
+            </div>
+            <div class="nav-item">
+              <div class="nav-icon"></div>
+              <div class="nav-label">Messages</div>
+            </div>
+            <div class="nav-item">
+              <div class="nav-icon"></div>
+              <div class="nav-label">Contacts</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Dark Mode Conversation -->
+      <div>
+        <h2 class="wireframe-title">Dark Mode</h2>
+        <div class="wireframe dark-mode">
+          <div class="connection-status mesh-status">Mesh Network · 2 hops</div>
+          <div class="header">
+            <div class="header-title">Alex Kim</div>
+            <div class="header-actions">
+              <div class="header-icon"></div>
+              <div class="header-icon"></div>
+            </div>
+          </div>
+          
+          <div class="content">
+            <div class="message-thread">
+              <div class="date-separator">
+                <span class="date-text">Today</span>
+              </div>
+              
+              <div class="message message-incoming">
+                <div class="message-text">Hey, are you free to meet up today?</div>
+                <div class="message-time">10:30 AM</div>
+              </div>
+              
+              <div class="message message-outgoing">
+                <div class="message-text">Sure! What time works for you?</div>
+                <div class="message-time">10:35 AM <span class="message-status"><span class="status-icon"></span></span></div>
+              </div>
+              
+              <div class="message message-incoming">
+                <div class="message-text">How about 3pm at the coffee shop downtown?</div>
+                <div class="message-time">10:37 AM</div>
+              </div>
+              
+              <div class="message message-outgoing message-ephemeral">
+                <div class="message-text">I'll bring the confidential documents we discussed.</div>
+                <div class="message-time">10:42 AM <span class="message-status"><span class="status-icon"></span></span></div>
+                <div class="countdown-timer">
+                  <svg viewBox="0 0 36 36">
+                    <circle cx="18" cy="18" r="16"></circle>
+                  </svg>
+                </div>
+                <div style="font-size: 10px; margin-top: 8px; text-align: center; opacity: 0.8;">This message will self-destruct in 30 seconds</div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="message-input-container">
+            <div class="attachment-button"></div>
+            <div class="message-input">Type a message...</div>
+            <div class="send-button"></div>
+          </div>
+          
+          <div class="nav-bar">
+            <div class="nav-item active">
+              <div class="nav-icon"></div>
+              <div class="nav-label">Messages</div>
+            </div>
+            <div class="nav-item">
+              <div class="nav-icon"></div>
+              <div class="nav-label">Contacts</div>
+            </div>
+            <div class="nav-item">
+              <div class="nav-icon"></div>
+              <div class="nav-label">Settings</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Offline Maps Screen -->
+      <div>
+        <h2 class="wireframe-title">Offline Maps</h2>
+        <div class="wireframe">
+          <div class="header">
+            <div class="header-title">Offline Maps</div>
+            <div class="header-actions">
+              <div class="header-icon"></div>
+            </div>
+          </div>
+          
+          <div class="content">
+            <div style="height: 250px; background-color: #E8EEF2; border-radius: var(--radius-md); position: relative; overflow: hidden; margin-bottom: var(--spacing-md);">
+              <!-- Simplified map representation -->
+              <div style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: linear-gradient(135deg, #D4E6F1 0%, #A9CCE3 100%);"></div>
+              
+              <!-- Roads -->
+              <div style="position: absolute; top: 50px; left: 0; right: 0; height: 10px; background-color: #AEB6BF;"></div>
+              <div style="position: absolute; top: 0; left: 100px; bottom: 0; width: 8px; background-color: #AEB6BF;"></div>
+              <div style="position: absolute; top: 150px; left: 0; right: 0; height: 6px; background-color: #AEB6BF;"></div>
+              
+              <!-- User location -->
+              <div style="position: absolute; top: 120px; left: 180px; width: 20px; height: 20px; border-radius: 50%; background-color: var(--hermes-gold); border: 3px solid white; box-shadow: 0 0 0 2px rgba(0,0,0,0.1);"></div>
+              
+              <!-- Nearby users -->
+              <div style="position: absolute; top: 80px; left: 220px; width: 12px; height: 12px; border-radius: 50%; background-color: var(--twilight-blue); border: 2px solid white;"></div>
+              <div style="position: absolute; top: 180px; left: 120px; width: 12px; height: 12px; border-radius: 50%; background-color: var(--twilight-blue); border: 2px solid white;"></div>
+              
+              <!-- Meeting point -->
+              <div style="position: absolute; top: 70px; left: 150px; width: 16px; height: 16px; background-color: var(--messenger-purple); transform: rotate(45deg);"></div>
+              
+              <!-- Controls -->
+              <div style="position: absolute; bottom: 10px; right: 10px; display: flex; flex-direction: column; gap: 8px;">
+                <div style="width: 30px; height: 30px; background-color: white; border-radius: 4px; display: flex; align-items: center; justify-content: center; box-shadow: var(--shadow-sm);">+</div>
+                <div style="width: 30px; height: 30px; background-color: white; border-radius: 4px; display: flex; align-items: center; justify-content: center; box-shadow: var(--shadow-sm);">−</div>
+              </div>
+              
+              <div style="position: absolute; bottom: 10px; left: 10px; background-color: white; border-radius: 4px; padding: 4px 8px; font-size: 12px; box-shadow: var(--shadow-sm);">
+                Offline · Last updated 2h ago
+              </div>
+            </div>
+            
+            <div style="margin-bottom: var(--spacing-lg);">
+              <div style="font-weight: 600; margin-bottom: var(--spacing-sm);">Nearby Contacts</div>
+              <div class="contact-item" style="padding: var(--spacing-sm); background-color: var(--light-surface); border-radius: var(--radius-md); margin-bottom: var(--spacing-sm);">
+                <div class="contact-avatar" style="width: 32px; height: 32px;"></div>
+                <div class="contact-details">
+                  <div class="contact-name">Alex Kim</div>
+                  <div class="contact-status">300m away · Last updated 5m ago</div>
+                </div>
+              </div>
+              <div class="contact-item" style="padding: var(--spacing-sm); background-color: var(--light-surface); border-radius: var(--radius-md);">
+                <div class="contact-avatar" style="width: 32px; height: 32px;"></div>
+                <div class="contact-details">
+                  <div class="contact-name">Jamie Chen</div>
+                  <div class="contact-status">1.2km away · Last updated 15m ago</div>
+                </div>
+              </div>
+            </div>
+            
+            <div style="margin-bottom: var(--spacing-md);">
+              <div style="font-weight: 600; margin-bottom: var(--spacing-sm);">Meeting Points</div>
+              <div style="padding: var(--spacing-sm); background-color: var(--light-surface); border-radius: var(--radius-md); display: flex; align-items: center; gap: var(--spacing-sm);">
+                <div style="width: 16px; height: 16px; background-color: var(--messenger-purple); transform: rotate(45deg);"></div>
+                <div style="flex: 1;">
+                  <div style="font-weight: 500;">Coffee Shop</div>
+                  <div style="font-size: var(--font-size-xs); color: var(--light-text-secondary);">Set by Alex · 500m from your location</div>
+                </div>
+                <div style="padding: 4px 8px; background-color: var(--hermes-gold); color: white; border-radius: var(--radius-sm); font-size: var(--font-size-xs);">
+                  Navigate
+                </div>
+              </div>
+            </div>
+            
+            <div style="display: flex; gap: var(--spacing-md);">
+              <div style="flex: 1; padding: var(--spacing-md); text-align: center; border-radius: var(--radius-md); background-color: var(--light-surface); border: 1px solid var(--light-divider);">
+                <div style="width: 24px; height: 24px; background-color: var(--twilight-blue); border-radius: 50%; margin: 0 auto var(--spacing-xs);"></div>
+                Share Location
+              </div>
+              <div style="flex: 1; padding: var(--spacing-md); text-align: center; border-radius: var(--radius-md); background-color: var(--light-surface); border: 1px solid var(--light-divider);">
+                <div style="width: 24px; height: 24px; background-color: var(--messenger-purple); border-radius: 50%; margin: 0 auto var(--spacing-xs);"></div>
+                Set Meeting Point
+              </div>
+            </div>
+          </div>
+          
+          <div class="nav-bar">
+            <div class="nav-item">
+              <div class="nav-icon"></div>
+              <div class="nav-label">Messages</div>
+            </div>
+            <div class="nav-item">
+              <div class="nav-icon"></div>
+              <div class="nav-label">Contacts</div>
+            </div>
+            <div class="nav-item active">
+              <div class="nav-icon"></div>
+              <div class="nav-label">Maps</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

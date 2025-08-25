@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hermes Messaging App - Wireframes</title>
+  <link rel="stylesheet" href="styles.css">
+<script src="https://sites.super.myninja.ai/_assets/ninja-daytona-script.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Hermes Messaging App - Wireframes</h1>
+    <p>These wireframes illustrate the minimalist, offline-first design approach for the Hermes messaging application.</p>
+    
+    <div class="wireframe-container">
+      <!-- Conversation List Screen -->
+      <div>
+        <h2 class="wireframe-title">Conversations</h2>
+        <div class="wireframe">
+          <div class="connection-status">Connected to Internet</div>
+          <div class="header">
+            <div class="header-title">Messages</div>
+            <div class="header-actions">
+              <div class="header-icon"></div>
+            </div>
+          </div>
+          
+          <div class="content">
+            <div class="search-bar">
+              <div class="search-icon"></div>
+              <div class="search-placeholder">Search messages</div>
+            </div>
+            
+            <div class="conversation-list">
+              <div class="conversation-item">
+                <div class="conversation-avatar"></div>
+                <div class="conversation-details">
+                  <div class="conversation-header">
+                    <div class="conversation-name">Alex Kim</div>
+                    <div class="conversation-time">10:42 AM</div>
+                  </div>
+                  <div class="conversation-preview">Let's meet at the coffee shop around 3pm</div>
+                  <div class="conversation-status">
+                    <div class="status-indicator status-online"></div>
+                    <div class="status-text">Online</div>
+                  </div>
+                </div>
+              </div>
+              
+              <div class="conversation-item">
+                <div class="conversation-avatar"></div>
+                <div class="conversation-details">
+                  <div class="conversation-header">
+                    <div class="conversation-name">Taylor Morgan</div>
+                    <div class="conversation-time">Yesterday</div>
+                  </div>
+                  <div class="conversation-preview">Did you get the files I sent?</div>
+                  <div class="conversation-status">
+                    <div class="status-indicator status-offline"></div>
+                    <div class="status-text">Offline</div>
+                  </div>
+                </div>
+              </div>
+              
+              <div class="conversation-item">
+                <div class="conversation-avatar"></div>
+                <div class="conversation-details">
+                  <div class="conversation-header">
+                    <div class="conversation-name">Project Team</div>
+                    <div class="conversation-time">Yesterday</div>
+                  </div>
+                  <div class="conversation-preview">Jordan: I've updated the schedule</div>
+                  <div class="conversation-status">
+                    <div class="status-indicator status-mesh"></div>
+                    <div class="status-text">Mesh · 3 online</div>
+                  </div>
+                </div>
+              </div>
+              
+              <div class="conversation-item">
+                <div class="conversation-avatar"></div>
+                <div class="conversation-details">
+                  <div class="conversation-header">
+                    <div class="conversation-name">Sam Rivera</div>
+                    <div class="conversation-time">Monday</div>
+                  </div>
+                  <div class="conversation-preview">Thanks for the help with the presentation!</div>
+                  <div class="conversation-status">
+                    <div class="status-indicator status-offline"></div>
+                    <div class="status-text">Last seen 2d ago</div>
+                  </div>
+                </div>
+              </div>
+              
+              <div class="conversation-item">
+                <div class="conversation-avatar"></div>
+                <div class="conversation-details">
+                  <div class="conversation-header">
+                    <div class="conversation-name">Jamie Chen</div>
+                    <div class="conversation-time">Sunday</div>
+                  </div>
+                  <div class="conversation-preview">Are we still on for hiking this weekend?</div>
+                  <div class="conversation-status">
+                    <div class="status-indicator status-online"></div>
+                    <div class="status-text">Online</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="fab">
+            <div class="fab-icon"></div>
+          </div>
+          
+          <div class="nav-bar">
+            <div class="nav-item active">
+              <div class="nav-icon"></div>
+              <div class="nav-label">Messages</div>
+            </div>
+            <div class="nav-item">
+              <div class="nav-icon"></div>
+              <div class="nav-label">Contacts</div>
+            </div>
+            <div class="nav-item">
+              <div class="nav-icon"></div>
+              <div class="nav-label">Settings</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Message Thread Screen -->
+      <div>
+        <h2 class="wireframe-title">Conversation</h2>
+        <div class="wireframe">
+          <div class="connection-status mesh-status">Mesh Network · 2 hops</div>
+          <div class="header">
+            <div class="header-title">Alex Kim</div>
+            <div class="header-actions">
+              <div class="header-icon"></div>
+              <div class="header-icon"></div>
+            </div>
+          </div>
+          
+          <div class="content">
+            <div class="message-thread">
+              <div class="date-separator">
+                <span class="date-text">Today</span>
+              </div>
+              
+              <div class="message message-incoming">
+                <div class="message-text">Hey, are you free to meet up today?</div>
+                <div class="message-time">10:30 AM</div>
+              </div>
+              
+              <div class="message message-outgoing">
+                <div class="message-text">Sure! What time works for you?</div>
+                <div class="message-time">10:35 AM <span class="message-status"><span class="status-icon"></span></span></div>
+              </div>
+              
+              <div class="message message-incoming">
+                <div class="message-text">How about 3pm at the coffee shop downtown?</div>
+                <div class="message-time">10:37 AM</div>
+              </div>
+              
+              <div class="message message-outgoing">
+                <div class="message-text">Perfect. I'll be there. Should I bring the project notes?</div>
+                <div class="message-time">10:42 AM <span class="message-status"><span class="status-icon"></span></span></div>
+              </div>
+              
+              <div class="message message-incoming">
+                <div class="message-text">Yes please! And I'll bring the updated designs we talked about.</div>
+                <div class="message-time">10:45 AM</div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="message-input-container">
+            <div class="attachment-button"></div>
+            <div class="message-input">Type a message...</div>
+            <div class="send-button"></div>
+          </div>
+          
+          <div class="nav-bar">
+            <div class="nav-item active">
+              <div class="nav-icon"></div>
+              <div class="nav-label">Messages</div>
+            </div>
+            <div class="nav-item">
+              <div class="nav-icon"></div>
+              <div class="nav-label">Contacts</div>
+            </div>
+            <div class="nav-item">
+              <div class="nav-icon"></div>
+              <div class="nav-label">Settings</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Contacts Screen -->
+      <div>
+        <h2 class="wireframe-title">Contacts</h2>
+        <div class="wireframe">
+          <div class="header">
+            <div class="header-title">Contacts</div>
+            <div class="header-actions">
+              <div class="header-icon"></div>
+            </div>
+          </div>
+          
+          <div class="content">
+            <div class="search-bar">
+              <div class="search-icon"></div>
+              <div class="search-placeholder">Search contacts</div>
+            </div>
+            
+            <div class="contact-list">
+              <div class="contact-section">
+                <div class="section-header">NEARBY</div>
+                <div class="contact-item">
+                  <div class="contact-avatar"></div>
+                  <div class="contact-details">
+                    <div class="contact-name">Alex Kim</div>
+                    <div class="contact-status">Online · 5m away</div>
+                  </div>
+                </div>
+                <div class="contact-item">
+                  <div class="contact-avatar"></div>
+                  <div class="contact-details">
+                    <div class="contact-name">Jamie Chen</div>
+                    <div class="contact-status">Online · 15m away</div>
+                  </div>
+                </div>
+              </div>
+              
+              <div class="contact-section">
+                <div class="section-header">ALL CONTACTS</div>
+                <div class="contact-item">
+                  <div class="contact-avatar"></div>
+                  <div class="contact-details">
+                    <div class="contact-name">Alex Kim</div>
+                    <div class="contact-status">Online</div>
+                  </div>
+                </div>
+                <div class="contact-item">
+                  <div class="contact-avatar"></div>
+                  <div class="contact-details">
+                    <div class="contact-name">Jamie Chen</div>
+                    <div class="contact-status">Online</div>
+                  </div>
+                </div>
+                <div class="contact-item">
+                  <div class="contact-avatar"></div>
+                  <div class="contact-details">
+                    <div class="contact-name">Jordan Taylor</div>
+                    <div class="contact-status">Mesh network · 2 hops</div>
+                  </div>
+                </div>
+                <div class="contact-item">
+                  <div class="contact-avatar"></div>
+                  <div class="contact-details">
+                    <div class="contact-name">Sam Rivera</div>
+                    <div class="contact-status">Last seen 2d ago</div>
+                  </div>
+                </div>
+                <div class="contact-item">
+                  <div class="contact-avatar"></div>
+                  <div class="contact-details">
+                    <div class="contact-name">Taylor Morgan</div>
+                    <div class="contact-status">Offline</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="fab">
+            <div class="fab-icon"></div>
+          </div>
+          
+          <div class="nav-bar">
+            <div class="nav-item">
+              <div class="nav-icon"></div>
+              <div class="nav-label">Messages</div>
+            </div>
+            <div class="nav-item active">
+              <div class="nav-icon"></div>
+              <div class="nav-label">Contacts</div>
+            </div>
+            <div class="nav-item">
+              <div class="nav-icon"></div>
+              <div class="nav-label">Settings</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Settings Screen -->
+      <div>
+        <h2 class="wireframe-title">Settings</h2>
+        <div class="wireframe">
+          <div class="header">
+            <div class="header-title">Settings</div>
+          </div>
+          
+          <div class="content">
+            <div class="settings-list">
+              <div class="settings-group">
+                <div class="settings-group-title">ACCOUNT</div>
+                <div class="settings-item">
+                  <div class="settings-icon"></div>
+                  <div class="settings-details">
+                    <div class="settings-label">Profile</div>
+                    <div class="settings-description">Manage your personal information</div>
+                  </div>
+                  <div class="settings-action"></div>
+                </div>
+                <div class="settings-item">
+                  <div class="settings-icon"></div>
+                  <div class="settings-details">
+                    <div class="settings-label">Privacy</div>
+                    <div class="settings-description">Control your data and visibility</div>
+                  </div>
+                  <div class="settings-action"></div>
+                </div>
+              </div>
+              
+              <div class="settings-group">
+                <div class="settings-group-title">COMMUNICATION</div>
+                <div class="settings-item">
+                  <div class="settings-icon"></div>
+                  <div class="settings-details">
+                    <div class="settings-label">Offline Mode</div>
+                    <div class="settings-description">Manage mesh network settings</div>
+                  </div>
+                  <div class="settings-action"></div>
+                </div>
+                <div class="settings-item">
+                  <div class="settings-icon"></div>
+                  <div class="settings-details">
+                    <div class="settings-label">Message Encryption</div>
+                    <div class="settings-description">View encryption status and keys</div>
+                  </div>
+                  <div class="settings-action"></div>
+                </div>
+                <div class="settings-item">
+                  <div class="settings-icon"></div>
+                  <div class="settings-details">
+                    <div class="settings-label">Emergency Mode</div>
+                    <div class="settings-description">Configure emergency settings</div>
+                  </div>
+                  <div class="settings-action"></div>
+                </div>
+              </div>
+              
+              <div class="settings-group">
+                <div class="settings-group-title">APPEARANCE</div>
+                <div class="settings-item">
+                  <div class="settings-icon"></div>
+                  <div class="settings-details">
+                    <div class="settings-label">Theme</div>
+                    <div class="settings-description">Light, Dark, or System</div>
+                  </div>
+                  <div class="settings-action"></div>
+                </div>
+                <div class="settings-item">
+                  <div class="settings-icon"></div>
+                  <div class="settings-details">
+                    <div class="settings-label">Accessibility</div>
+                    <div class="settings-description">Text size, contrast, and more</div>
+                  </div>
+                  <div class="settings-action"></div>
+                </div>
+              </div>
+              
+              <div class="settings-group">
+                <div class="settings-group-title">ABOUT</div>
+                <div class="settings-item">
+                  <div class="settings-icon"></div>
+                  <div class="settings-details">
+                    <div class="settings-label">About Hermes</div>
+                    <div class="settings-description">Version 1.0.0</div>
+                  </div>
+                  <div class="settings-action"></div>
+                </div>
+                <div class="settings-item">
+                  <div class="settings-icon"></div>
+                  <div class="settings-details">
+                    <div class="settings-label">Help & Support</div>
+                  </div>
+                  <div class="settings-action"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="nav-bar">
+            <div class="nav-item">
+              <div class="nav-icon"></div>
+              <div class="nav-label">Messages</div>
+            </div>
+            <div class="nav-item">
+              <div class="nav-icon"></div>
+              <div class="nav-label">Contacts</div>
+            </div>
+            <div class="nav-item active">
+              <div class="nav-icon"></div>
+              <div class="nav-label">Settings</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Dark Mode Conversation List -->
+      <div>
+        <h2 class="wireframe-title">Dark Mode</h2>
+        <div class="wireframe dark-mode">
+          <div class="connection-status">Connected to Internet</div>
+          <div class="header">
+            <div class="header-title">Messages</div>
+            <div class="header-actions">
+              <div class="header-icon"></div>
+            </div>
+          </div>
+          
+          <div class="content">
+            <div class="search-bar">
+              <div class="search-icon"></div>
+              <div class="search-placeholder">Search messages</div>
+            </div>
+            
+            <div class="conversation-list">
+              <div class="conversation-item">
+                <div class="conversation-avatar"></div>
+                <div class="conversation-details">
+                  <div class="conversation-header">
+                    <div class="conversation-name">Alex Kim</div>
+                    <div class="conversation-time">10:42 AM</div>
+                  </div>
+                  <div class="conversation-preview">Let's meet at the coffee shop around 3pm</div>
+                  <div class="conversation-status">
+                    <div class="status-indicator status-online"></div>
+                    <div class="status-text">Online</div>
+                  </div>
+                </div>
+              </div>
+              
+              <div class="conversation-item">
+                <div class="conversation-avatar"></div>
+                <div class="conversation-details">
+                  <div class="conversation-header">
+                    <div class="conversation-name">Taylor Morgan</div>
+                    <div class="conversation-time">Yesterday</div>
+                  </div>
+                  <div class="conversation-preview">Did you get the files I sent?</div>
+                  <div class="conversation-status">
+                    <div class="status-indicator status-offline"></div>
+                    <div class="status-text">Offline</div>
+                  </div>
+                </div>
+              </div>
+              
+              <div class="conversation-item">
+                <div class="conversation-avatar"></div>
+                <div class="conversation-details">
+                  <div class="conversation-header">
+                    <div class="conversation-name">Project Team</div>
+                    <div class="conversation-time">Yesterday</div>
+                  </div>
+                  <div class="conversation-preview">Jordan: I've updated the schedule</div>
+                  <div class="conversation-status">
+                    <div class="status-indicator status-mesh"></div>
+                    <div class="status-text">Mesh · 3 online</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="fab">
+            <div class="fab-icon"></div>
+          </div>
+          
+          <div class="nav-bar">
+            <div class="nav-item active">
+              <div class="nav-icon"></div>
+              <div class="nav-label">Messages</div>
+            </div>
+            <div class="nav-item">
+              <div class="nav-icon"></div>
+              <div class="nav-label">Contacts</div>
+            </div>
+            <div class="nav-item">
+              <div class="nav-icon"></div>
+              <div class="nav-label">Settings</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Emergency Mode Screen -->
+      <div>
+        <h2 class="wireframe-title">Emergency Mode</h2>
+        <div class="wireframe">
+          <div class="connection-status" style="background-color: var(--error);">EMERGENCY MODE ACTIVE</div>
+          <div class="header" style="background-color: #FFF3F3;">
+            <div class="header-title">Emergency Contacts</div>
+            <div class="header-actions">
+              <div class="header-icon"></div>
+            </div>
+          </div>
+          
+          <div class="content">
+            <div style="text-align: center; margin: var(--spacing-lg) 0;">
+              <div style="width: 80px; height: 80px; border-radius: 50%; background-color: var(--error); margin: 0 auto;"></div>
+              <h3 style="color: var(--error); margin-top: var(--spacing-md);">SOS Active</h3>
+              <p style="color: var(--text-secondary); font-size: var(--font-size-sm);">Broadcasting your location to emergency contacts</p>
+              <div style="padding: var(--spacing-md); background-color: #FFF3F3; border-radius: var(--radius-md); margin-top: var(--spacing-md);">
+                <p style="margin: 0; font-size: var(--font-size-sm); color: var(--error);">Battery Saving Mode Enabled</p>
+                <p style="margin: var(--spacing-xs) 0 0; font-size: var(--font-size-xs); color: var(--text-secondary);">Estimated 36 hours remaining</p>
+              </div>
+            </div>
+            
+            <div class="contact-section">
+              <div class="section-header" style="background-color: #FFF3F3; color: var(--error);">EMERGENCY CONTACTS</div>
+              <div class="contact-item">
+                <div class="contact-avatar"></div>
+                <div class="contact-details">
+                  <div class="contact-name">Alex Kim</div>
+                  <div class="contact-status" style="color: var(--success);">Message Delivered · 5m ago</div>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-avatar"></div>
+                <div class="contact-details">
+                  <div class="contact-name">Emergency Services</div>
+                  <div class="contact-status">Attempting to reach...</div>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-avatar"></div>
+                <div class="contact-details">
+                  <div class="contact-name">Jamie Chen</div>
+                  <div class="contact-status" style="color: var(--success);">Message Delivered · 8m ago</div>
+                </div>
+              </div>
+            </div>
+            
+            <div style="margin-top: var(--spacing-xl); text-align: center;">
+              <div style="padding: var(--spacing-md); background-color: var(--error); color: white; border-radius: var(--radius-md); display: inline-block;">
+                Deactivate Emergency Mode
+              </div>
+            </div>
+          </div>
+          
+          <div class="nav-bar" style="background-color: #FFF3F3;">
+            <div class="nav-item active">
+              <div class="nav-icon" style="background-color: var(--error);"></div>
+              <div class="nav-label" style="color: var(--error);">Emergency</div>
+            </div>
+            <div class="nav-item">
+              <div class="nav-icon"></div>
+              <div class="nav-label">Messages</div>
+            </div>
+            <div class="nav-item">
+              <div class="nav-icon"></div>
+              <div class="nav-label">Contacts</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
